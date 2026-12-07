@@ -135,6 +135,10 @@ h2 {
   -webkit-transition: opacity .2s ease-in-out;
 }
 
+.venue-accepted {
+  color: rgb(167, 13, 13);
+}
+
 span.highlight {
   background-color: #ffffd0;
 }
@@ -145,19 +149,6 @@ span.highlight {
     display: inline-block;
     border-radius: 10px;
 }
-.ongoing {
-  margin: 0.5em 0 0;
-  padding-left: 1.2em;
-}
-
-.ongoing li {
-  margin-bottom: 0.6em;
-}
-
-.ongoing .who {
-  color: #555;
-}
-
 .news-archive {
   margin: 0 0 2em;
 }
@@ -199,7 +190,8 @@ span.highlight {
   border-radius: 4px;
 }
 
-video.papershot {
+video.papershot,
+img.papershot {
   height: auto;
   border: 1px solid #e2e2e2;
   box-sizing: border-box;
